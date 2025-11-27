@@ -1,4 +1,4 @@
-//Alert - Apresenta uma mensagem na tela
+                    //Alert - Apresenta uma mensagem na tela
 window.alert("Olá Turma do borges")
 //Confirm - Pergunta com ok/ cancela (Retorna com um True ou false)
 window.confirm("O jonas vai casar!")
